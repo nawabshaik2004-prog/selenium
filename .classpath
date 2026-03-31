@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-25">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/auto-service-annotations-1.1.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/auto-service-annotations-1.1.1-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/byte-buddy-1.18.5.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/byte-buddy-1.18.5-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/error_prone_annotations-2.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/error_prone_annotations-2.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/failureaccess-1.0.3.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/failureaccess-1.0.3-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/guava-33.5.0-jre.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/guava-33.5.0-jre-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/j2objc-annotations-3.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/j2objc-annotations-3.1-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/jspecify-1.0.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/jspecify-1.0.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-api-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-api-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-common-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-common-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-context-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-context-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-exporter-logging-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-exporter-logging-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-common-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-common-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-extension-autoconfigure-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-extension-autoconfigure-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-extension-autoconfigure-spi-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-extension-autoconfigure-spi-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-logs-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-logs-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-metrics-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-metrics-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-trace-1.59.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/opentelemetry-sdk-trace-1.59.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-api-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-api-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-chrome-driver-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-chrome-driver-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-chromium-driver-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-chromium-driver-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-devtools-v143-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-devtools-v143-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-devtools-v144-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-devtools-v144-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-devtools-v145-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-devtools-v145-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-edge-driver-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-edge-driver-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-firefox-driver-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-firefox-driver-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-http-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-http-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-ie-driver-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-ie-driver-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-java-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-java-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-json-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-json-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-manager-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-manager-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-os-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-os-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-remote-driver-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-remote-driver-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-safari-driver-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-safari-driver-4.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-support-4.41.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Nawab/selenium jars/selenium-support-4.41.0-sources.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
